@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-sound-scenario-wl-night",
+  "kind": "sound_scenario",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-sound-scenario-wl-night/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-sound-scenario-wl-night/",
+  "status": "planned"
+}
